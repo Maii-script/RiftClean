@@ -1,25 +1,30 @@
 # RiftClean
+
 <p align="center">
-  <img src="16784b78-a218-4b35-99af-2707f75b31ea.png" alt="Captura de pantalla de RiftClean" width="750" />
+  <img src="16784b78-a218-4b35-99af-2707f75b31ea.png" alt="RiftClean Screenshot" width="750" />
 </p>
 
-Limpiador y analizador profundo de discos para **Windows 11**, ultra ligero y rápido, construido con **Rust + Tauri v2 + React** y con una interfaz oscura inspirada en el cliente de Riot Games.
+<p align="center">
+  <b>English</b> | <a href="README.es.md">Español</a>
+</p>
 
-## Características
-- **Ultra ligero:** Instalador de ~2 MB (sin el peso de Electron).
-- **Modo Simulación (Dry Run):** Activado por defecto para revisar exactamente qué se va a borrar antes de tocar un solo archivo.
-- **Limpieza profunda:** Temporales de Windows, caché de shaders GPU (NVIDIA/DirectX), cachés de navegadores Chromium (sin tocar contraseñas ni sesiones), cachés de launchers (Steam, Riot, Discord) y detección inteligente de residuos de apps desinstaladas.
-- **Escaneo paralelo:** Motor en Rust multihilo para analizar discos rápidamente.
+An ultra-lightweight and fast disk & cache cleaner for **Windows 11**, built with **Rust + Tauri v2 + React** and featuring a dark UI inspired by the Riot Games client.
 
-## Descarga
-Ve a la sección de [**Releases**](https://github.com/Maii-script/RiftClean/releases) y descarga `RiftClean_0.1.0_x64-setup.exe`.
+## Features
+- **Ultra-lightweight:** ~2 MB installer (no Electron bloat).
+- **Dry Run Mode:** Enabled by default so you can preview exactly what will be removed before deleting anything.
+- **Deep Cleaning:** Windows temp files, GPU shader caches (NVIDIA/DirectX), Chromium browser caches (without touching passwords or sessions), game launcher caches (Steam, Riot, Discord), and leftover detection for uninstalled apps.
+- **Parallel Scanning:** Multi-threaded Rust engine for fast disk analysis.
 
-> **Nota sobre Windows SmartScreen:** Al ser un proyecto open source sin certificado de firma digital de pago, Windows podría mostrar *"Windows protegió su PC"*. Haz clic en **"Más información" → "Ejecutar de todas formas"**.
+## Download
+Head to the [**Releases**](https://github.com/Maii-script/RiftClean/releases) page and download `RiftClean_0.1.0_x64-setup.exe`.
 
-## Compilar desde el código fuente
-Requisitos: [Rust](https://rustup.rs/) y [Node.js LTS](https://nodejs.org/).
+> **Windows SmartScreen Note:** Because this is an open-source project without a paid code-signing certificate, Windows may display *"Windows protected your PC"*. Click **"More info" → "Run anyway"**.
 
-```bash```
+## Build from source
+Requirements: [Rust](https://rustup.rs/) and [Node.js LTS](https://nodejs.org/).
+
+```bash
 npm install
-npm run tauri dev    # Modo desarrollo
-npm run tauri build  # Generar instalador .exe
+npm run tauri dev    # Development mode
+npm run tauri build  # Build .exe installer
