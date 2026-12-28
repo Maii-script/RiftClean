@@ -1,5 +1,7 @@
 # RiftClean
-
+<p align="center">
+  <img src="16784b78-a218-4b35-99af-2707f75b31ea.png" alt="Captura de pantalla de RiftClean" width="750" />
+</p>
 Limpiador y analizador profundo de discos para **Windows 11**, ultra ligero y rápido, construido con **Rust + Tauri v2 + React** y con una interfaz oscura inspirada en el cliente de Riot Games.
 
 ## Características
@@ -16,7 +18,7 @@ Ve a la sección de [**Releases**](https://github.com/Maii-script/RiftClean/rele
 ## Compilar desde el código fuente
 Requisitos: [Rust](https://rustup.rs/) y [Node.js LTS](https://nodejs.org/).
 
-```bash
+```bash```
 npm install
 npm run tauri dev    # Modo desarrollo
 npm run tauri build  # Generar instalador .exe
